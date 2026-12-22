@@ -1,0 +1,18 @@
+{
+  "plots": 36,
+  "blocks": 4,
+  "mae_mg_ha": 6.68,
+  "bias_mg_ha": 0.27,
+  "stands": [
+    {
+      "id": "A1",
+      "biomass_mg_ha": 95.46,
+      "carbon_mg": 448.67
+    },
+    {
+      "id": "B1",
+      "biomass_mg_ha": 211.71,
+      "carbon_mg": 995.03
+    }
+  ]
+}

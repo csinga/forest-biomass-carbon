@@ -1,0 +1,235 @@
+{
+  "plots": [
+    {
+      "block": "A",
+      "p95_m": 33.06,
+      "cover": 0.41,
+      "biomass_mg_ha": 145.51
+    },
+    {
+      "block": "A",
+      "p95_m": 11.27,
+      "cover": 0.98,
+      "biomass_mg_ha": 68.05
+    },
+    {
+      "block": "A",
+      "p95_m": 30.75,
+      "cover": 0.8,
+      "biomass_mg_ha": 258.1
+    },
+    {
+      "block": "A",
+      "p95_m": 34.0,
+      "cover": 0.54,
+      "biomass_mg_ha": 193.52
+    },
+    {
+      "block": "A",
+      "p95_m": 26.12,
+      "cover": 0.57,
+      "biomass_mg_ha": 137.87
+    },
+    {
+      "block": "A",
+      "p95_m": 13.17,
+      "cover": 0.91,
+      "biomass_mg_ha": 93.03
+    },
+    {
+      "block": "A",
+      "p95_m": 28.54,
+      "cover": 0.53,
+      "biomass_mg_ha": 157.55
+    },
+    {
+      "block": "A",
+      "p95_m": 20.81,
+      "cover": 0.54,
+      "biomass_mg_ha": 97.02
+    },
+    {
+      "block": "A",
+      "p95_m": 18.34,
+      "cover": 0.45,
+      "biomass_mg_ha": 69.19
+    },
+    {
+      "block": "B",
+      "p95_m": 16.72,
+      "cover": 0.74,
+      "biomass_mg_ha": 105.6
+    },
+    {
+      "block": "B",
+      "p95_m": 24.43,
+      "cover": 0.64,
+      "biomass_mg_ha": 151.56
+    },
+    {
+      "block": "B",
+      "p95_m": 33.87,
+      "cover": 0.69,
+      "biomass_mg_ha": 255.48
+    },
+    {
+      "block": "B",
+      "p95_m": 7.51,
+      "cover": 0.48,
+      "biomass_mg_ha": 15.86
+    },
+    {
+      "block": "B",
+      "p95_m": 32.33,
+      "cover": 0.81,
+      "biomass_mg_ha": 276.06
+    },
+    {
+      "block": "B",
+      "p95_m": 14.74,
+      "cover": 0.69,
+      "biomass_mg_ha": 83.99
+    },
+    {
+      "block": "B",
+      "p95_m": 9.7,
+      "cover": 0.47,
+      "biomass_mg_ha": 22.07
+    },
+    {
+      "block": "B",
+      "p95_m": 19.65,
+      "cover": 0.9,
+      "biomass_mg_ha": 151.56
+    },
+    {
+      "block": "B",
+      "p95_m": 17.84,
+      "cover": 0.7,
+      "biomass_mg_ha": 97.11
+    },
+    {
+      "block": "C",
+      "p95_m": 32.6,
+      "cover": 0.61,
+      "biomass_mg_ha": 203.69
+    },
+    {
+      "block": "C",
+      "p95_m": 15.4,
+      "cover": 0.89,
+      "biomass_mg_ha": 103.12
+    },
+    {
+      "block": "C",
+      "p95_m": 31.43,
+      "cover": 0.6,
+      "biomass_mg_ha": 193.24
+    },
+    {
+      "block": "C",
+      "p95_m": 9.0,
+      "cover": 0.94,
+      "biomass_mg_ha": 57.48
+    },
+    {
+      "block": "C",
+      "p95_m": 19.81,
+      "cover": 0.47,
+      "biomass_mg_ha": 79.48
+    },
+    {
+      "block": "C",
+      "p95_m": 17.16,
+      "cover": 0.9,
+      "biomass_mg_ha": 131.38
+    },
+    {
+      "block": "C",
+      "p95_m": 27.01,
+      "cover": 0.57,
+      "biomass_mg_ha": 142.14
+    },
+    {
+      "block": "C",
+      "p95_m": 31.14,
+      "cover": 0.96,
+      "biomass_mg_ha": 301.14
+    },
+    {
+      "block": "C",
+      "p95_m": 20.5,
+      "cover": 0.68,
+      "biomass_mg_ha": 129.6
+    },
+    {
+      "block": "D",
+      "p95_m": 8.16,
+      "cover": 0.44,
+      "biomass_mg_ha": 26.95
+    },
+    {
+      "block": "D",
+      "p95_m": 22.38,
+      "cover": 0.67,
+      "biomass_mg_ha": 140.15
+    },
+    {
+      "block": "D",
+      "p95_m": 23.02,
+      "cover": 0.81,
+      "biomass_mg_ha": 165.77
+    },
+    {
+      "block": "D",
+      "p95_m": 9.29,
+      "cover": 0.41,
+      "biomass_mg_ha": 21.22
+    },
+    {
+      "block": "D",
+      "p95_m": 24.51,
+      "cover": 0.62,
+      "biomass_mg_ha": 140.54
+    },
+    {
+      "block": "D",
+      "p95_m": 23.7,
+      "cover": 0.82,
+      "biomass_mg_ha": 179.92
+    },
+    {
+      "block": "D",
+      "p95_m": 15.42,
+      "cover": 0.88,
+      "biomass_mg_ha": 110.74
+    },
+    {
+      "block": "D",
+      "p95_m": 31.12,
+      "cover": 0.93,
+      "biomass_mg_ha": 288.87
+    },
+    {
+      "block": "D",
+      "p95_m": 25.07,
+      "cover": 0.61,
+      "biomass_mg_ha": 141.35
+    }
+  ],
+  "carbon_fraction": 0.47,
+  "stands": [
+    {
+      "id": "A1",
+      "p95_m": 18,
+      "cover": 0.65,
+      "ha": 10
+    },
+    {
+      "id": "B1",
+      "p95_m": 25,
+      "cover": 0.88,
+      "ha": 10
+    }
+  ]
+}
